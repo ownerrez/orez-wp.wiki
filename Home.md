@@ -1,8 +1,4 @@
-To develop this plugin, install composer:
-
-```
-curl -sS https://getcomposer.org/installer | php
-```
+To develop this plugin, install composer: https://getcomposer.org/doc/00-intro.md
 
 Then run a composer upgrade in the root folder:
 
