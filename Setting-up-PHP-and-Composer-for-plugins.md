@@ -1,5 +1,5 @@
-Ref: https://www.microsoft.com/web/downloads/platform.aspx
-Ref: https://getcomposer.org/download/
+- https://www.microsoft.com/web/downloads/platform.aspx
+- https://getcomposer.org/download/
 
 This plugin uses Composer as a dependency manager. There is an installer for Windows but sometimes it doesn't work. Here's how to get everything set up:
 
