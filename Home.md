@@ -10,4 +10,4 @@ Then run a composer upgrade in the root folder:
 composer upgrade
 ```
 
-To release a new version, add a tag with the semantic version number (e.g. v1.0.0). 
+To release a new version, add a tag with the semantic version number (e.g. [v1.0.0](https://github.com/ownerrez/orez-wp/releases/tag/v1.0.0)). 
