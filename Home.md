@@ -9,3 +9,5 @@ Then run a composer upgrade in the root folder:
 ```
 composer upgrade
 ```
+
+To release a new version, add a tag with the semantic version number (e.g. v1.0.0). 
